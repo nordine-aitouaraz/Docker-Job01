@@ -2,62 +2,62 @@
 
 ## Installation
 
-![alt text](installation.png)
+![alt text](images/installation.png)
 
 ## Info
 
 docker info
-![alt text](docker-info.png)
+![alt text](images/docker-info.png)
 
 ## Conteneurs
 
 docker ps
-![alt text](docker-ps.png)
+![alt text](images/docker-ps.png)
 
 ## Images
 
 docker images
-![alt text](docker-image.png)
+![alt text](images/docker-image.png)
 
 ## Run
 
 docker run
-![alt text](dokcer-run.png)
+![alt text](images/dokcer-run.png)
 
 ## Stop
 
 docker stop
-![alt text](docker-stop.png)
+![alt text](images/docker-stop.png)
 
 ## Pull
 
 docker pull
-![alt text](docker-pull.png)
+![alt text](images/docker-pull.png)
 
 ## Verification
 
-![alt text](docker-verif.png)
+![alt text](images/docker-verif.png)
 
 ## Welcome
 
-![alt text](dokcer-wel.png)
+![alt text](images/dokcer-wel.png)
 
 ## Gestion
 
 ### Stop
 
 docker stop id
-![alt text](dokcer-stop-id.png)
+![alt text](images/dokcer-stop-id.png)
 
 ### Rm force
 
 docker rm -f id
-![alt text](docker-rm.png)
+![alt text](images/docker-rm.png)
 
 ### Rmi
 
 docker rmi id
-![alt text](docker-rmi.png)
+![alt text](images/docker-rmi.png)
 
 ## Nettoyage
 
